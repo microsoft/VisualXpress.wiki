@@ -2,7 +2,7 @@
 This wiki is a place where we can share change descriptions, release notes, and project roadmap in more detail. Many of the notes here can also be found in the project source [ReleaseNotes.txt](https://github.com/microsoft/VisualXpress/blob/main/ext/ReleaseNotes.txt)
 
 ## Version 2.10.1
-When working remotely, it's becoming more common for users to connect to perforce Broker servers over SSL, instead of relying on VPN to internal servers. This version fixes some long-standing issues with the tool using P4PORT values such as ssl:perforce.contoso.com. VisualXpress was also regretfully missing a decent UnitTest project.
+When working remotely, it's becoming more common for users to connect to perforce Broker servers over SSL, instead of relying on VPN to internal servers. This version fixes some long-standing issues with the tool using P4PORT values such as *ssl:perforce.contoso.com*. VisualXpress was also regretfully missing a decent UnitTest project.
 
 * Fixing bug connecting to a Perforce server over SSL
 * Updating to .NET Framework 4.7.2 for long path support by default
