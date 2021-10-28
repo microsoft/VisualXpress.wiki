@@ -2,7 +2,7 @@
 This wiki is a place where we can share change descriptions, release notes, and project roadmap in more detail. Many of the notes here can also be found in the project source [ReleaseNotes.txt](https://github.com/microsoft/VisualXpress/blob/main/ext/ReleaseNotes.txt)
 
 ## Version 2.11.2.0
-This version is an accumulation of fixes to support Visual Studio 2022 (x64) together with any past versions of VS that we wish. Generally following the recommended migration instructions here [update-visual-studio-extension|https://docs.microsoft.com/en-us/visualstudio/extensibility/migration/update-visual-studio-extension?view=vs-2022], together with some typical msbuild tricks help with manifest generation, version specification, and deployment. The performance improvement to launching p4v was discovered with the help debugging with tools from Epic Games.
+This version is an accumulation of fixes to support Visual Studio 2022 (x64) together with any past versions of VS that we wish. Generally following the recommended migration instructions here [update-visual-studio-extension](https://docs.microsoft.com/en-us/visualstudio/extensibility/migration/update-visual-studio-extension?view=vs-2022), together with some typical msbuild tricks help with manifest generation, version specification, and deployment. The performance improvement to launching p4v was discovered with the help debugging with tools from Epic Games.
 
 * Significant reduction in startup time for commands using p4v such as showing
   file history, revgraph, timelapse. To get the best startup performance, the 
