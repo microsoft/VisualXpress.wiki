@@ -1,6 +1,18 @@
 # Project Status
 This wiki is a place where we can share change descriptions, release notes, and project roadmap in more detail. Many of the notes here can also be found in the project source [ReleaseNotes.txt](https://github.com/microsoft/VisualXpress/blob/main/ext/ReleaseNotes.txt)
 
+## Version 2.11.4.0
+Surprised to see that VisualXpress didn't properly support diffing changes made to files opened for mode/add, which is now fixed. The single installation script is quick and simple, but it would be ideal (and faster) to have a single VSIX that could install the multiple packages at once. Possibly even use a MSIX installer if we have to. 
+
+* Adding support to "Diff Against Have Revision" for properly comparing file as target of
+  opened move operation
+* Fixing culture specific file path comparisons to be invariant across machines
+* Fixing multi-version installation & uninstallation scripts to use Visual Studio installer 
+  for 2017 and later
+
+## Version 2.11.3.0
+* Fixing property expansion when setting VisualXpressExtensionGallery
+
 ## Version 2.11.2.0
 This version is an accumulation of fixes to support Visual Studio 2022 (x64) together with any past versions of VS that we wish. Generally following the recommended migration instructions here [update-visual-studio-extension](https://docs.microsoft.com/en-us/visualstudio/extensibility/migration/update-visual-studio-extension?view=vs-2022), together with some typical msbuild tricks help with manifest generation, version specification, and deployment. The performance improvement to launching p4v was discovered with the help debugging with tools from Epic Games.
 
